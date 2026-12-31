@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" class="locked">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Sample Invitation | Charlotte & Henry — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Great+Vibes&family=Gulzar&family=Italianno&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="./mop-assets/poster.webp" />
+  <link rel="preload" as="image" href="./mop-assets/hero-frame.webp" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="locked">
+  <div class="app" id="app">
+    <!-- 1. الغلاف -->
+    <div class="cover" id="cover" role="button" tabindex="0" aria-label="Tap to open the invitation">
+      <img
+        class="cover-poster"
+        id="coverPoster"
+        src="./mop-assets/poster.webp"
+        alt="Pearl envelope with a wax seal"
+      />
+      <video
+        class="cover-video"
+        id="coverVideo"
+        src="./mop-assets/open.mp4"
+        poster="./mop-assets/poster.webp"
+        muted
+        playsinline
+        webkit-playsinline
+        preload="auto"
+      ></video>
+      <div class="cover-prompt" id="coverPrompt">
+        <span class="cover-prompt-ar">Tap the seal</span>
+        <span class="cover-prompt-en en-script" dir="ltr">To open</span>
+      </div>
+    </div>
+
+    <!-- 2. الواجهة الرئيسية -->
+    <section class="hero" id="hero" aria-label="Wedding Invitation">
+      <img
+        class="hero-bg"
+        src="./mop-assets/hero-frame.webp"
+        alt=""
+        aria-hidden="true"
+      />
+      <div class="hero-content" id="heroContent">
+        <p class="hero-monogram monogram hero-line" style="--hd: 0s" dir="ltr">C &amp; H</p>
+        <p class="hero-eyebrow hero-line" style="--hd: .12s">Celebrate with us</p>
+        <p class="hero-eyebrow-en en-italic hero-line" style="--hd: .20s" dir="ltr">The Wedding of</p>
+        <h1 class="hero-names">
+          <span class="hero-name ar-couple hero-line hero-script" style="--hd: .30s">Charlotte</span>
+          <span class="hero-amp hero-line" style="--hd: .42s">&</span>
+          <span class="hero-name ar-couple hero-line hero-script" style="--hd: .54s">Henry</span>
+        </h1>
+        <p class="hero-together hero-line" style="--hd: .68s">Together with their families,</p>
+        <p class="hero-date hero-line" style="--hd: .82s">Saturday, <span class="num-ltr" dir="ltr">09/18/2027</span></p>
+        <p class="hero-venue hero-line" style="--hd: .94s">Rosecliff</p>
+        <p class="hero-city hero-line" style="--hd: 1.06s">Newport</p>
+        <p class="hero-city-en en-italic hero-line" style="--hd: 1.14s" dir="ltr">Rhode Island</p>
+      </div>
+    </section>
+
+    <!-- 3. شريط العد التنازلي -->
+    <section class="countdown-band" id="countdown" aria-label="Wedding countdown">
+      <img
+        class="countdown-bg"
+        src="./mop-assets/countdown-frame.webp"
+        alt=""
+        aria-hidden="true"
+      />
+      <div class="countdown-overlay">
+        <h2 class="countdown-title rv" style="--d: 0s">Countdown</h2>
+        <div class="countdown-grid rv" style="--d: .1s" aria-live="polite" dir="ltr">
+          <div class="countdown-cell">
+            <span class="countdown-num num-ltr" id="cdDays">00</span>
+            <span class="countdown-label">Days</span>
+            <span class="countdown-label-en en-italic">&nbsp;</span>
+          </div>
+          <div class="countdown-cell">
+            <span class="countdown-num num-ltr" id="cdHours">00</span>
+            <span class="countdown-label">Hours</span>
+            <span class="countdown-label-en en-italic">&nbsp;</span>
+          </div>
+          <div class="countdown-cell">
+            <span class="countdown-num num-ltr" id="cdMinutes">00</span>
+            <span class="countdown-label">Minutes</span>
+            <span class="countdown-label-en en-italic">&nbsp;</span>
+          </div>
+          <div class="countdown-cell">
+            <span class="countdown-num num-ltr" id="cdSeconds">00</span>
+            <span class="countdown-label">Seconds</span>
+            <span class="countdown-label-en en-italic">&nbsp;</span>
+          </div>
+        </div>
+        <p class="countdown-sub rv-script" style="--d: .2s">
+          <span class="countdown-sub-ar">&nbsp;</span>
+          <span class="countdown-sub-en en-script" dir="ltr">See you soon</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. Venue -->
+    <section class="venue" id="venue" aria-label="Venue">
+      <h2 class="serif-title rv" style="--d: 0s">&nbsp;</h2>
+      <p class="venue-en-title en-script rv-script" style="--d: .08s" dir="ltr">The Venue</p>
+      <p class="label-sub venue-kicker rv" style="--d: .14s">Where we’ll celebrate</p>
+      <p class="label-en en-italic rv" style="--d: .18s" dir="ltr">&nbsp;</p>
+      <p class="venue-name rv" style="--d: .22s">Rosecliff</p>
+      <p class="venue-city rv" style="--d: .26s">Newport, RI</p>
+      <p class="venue-time rv" style="--d: .30s">
+        Saturday, <span class="num-ltr" dir="ltr">September 18,</span> <span class="num-ltr" dir="ltr">2027</span> | <span class="en-italic" dir="ltr">6:00 PM</span>
+      </p>
+      <p class="venue-note rv" style="--d: .35s">We’d love to share this special day with you.</p>
+
+      <div class="venue-art-wrap">
+        <img
+          class="venue-art rv-art"
+          style="--d: .4s"
+          src="./mop-assets/venue.webp"
+          alt="Watercolor of the venue"
+        />
+      </div>
+
+      <a
+        class="btn rv"
+        style="--d: .45s"
+        href="https://www.google.com/maps/search/?api=1&query=Rosecliff+Newport+RI"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Get directions 📍 <span class="btn-en en-italic" dir="ltr">Location</span></a>
+    </section>
+
+    <!-- 5. RSVP -->
+    <section class="rsvp" id="rsvp" aria-label="RSVP">
+      <div class="rsvp-head">
+        <h2 class="serif-title rv" style="--d: 0s">RSVP</h2>
+        <p class="rsvp-en en-script rv-script" style="--d: .08s" dir="ltr">Kindly Respond</p>
+        <p class="label-sub rsvp-kicker rv" style="--d: .14s">&nbsp;</p>
+        <p class="rsvp-sub rv" style="--d: .2s">We hope you can join us</p>
+      </div>
+
+      <form class="rsvp-form" id="rsvpForm" novalidate>
+        <div class="field rv" style="--d: .25s">
+          <label class="field-label" for="guestName">Full name</label>
+          <input
+            class="field-input"
+            id="guestName"
+            name="name"
+            type="text"
+            placeholder="Enter your full name"
+            autocomplete="name"
+            required
+          />
+          <p class="field-error" id="nameError" role="alert"></p>
+        </div>
+
+        <div class="field rv" style="--d: .3s">
+          <span class="field-label">Will you join us?</span>
+          <div class="attendance-grid" role="radiogroup" aria-label="Your reply">
+            <button class="choice-box" type="button" data-choice="yes" aria-pressed="false">
+              Joyfully accept
+            </button>
+            <button class="choice-box" type="button" data-choice="no" aria-pressed="false">
+              Regretfully decline
+            </button>
+          </div>
+          <p class="field-error" id="choiceError" role="alert"></p>
+        </div>
+
+        <div class="field rv" style="--d: .35s">
+          <label class="field-label" for="guestMessage">Leave a note for the couple</label>
+          <textarea
+            class="field-textarea"
+            id="guestMessage"
+            name="message"
+            maxlength="200"
+            placeholder="Your message to the couple..."
+          ></textarea>
+          <div class="char-counter num-ltr" id="charCounter" dir="ltr">0 / 200</div>
+        </div>
+
+        <div class="rsvp-submit-wrap rv" style="--d: .4s">
+          <button class="btn rsvp-submit" type="submit">Send</button>
+        </div>
+      </form>
+
+      <div class="rsvp-thanks" id="rsvpThanks" hidden>
+        <p class="rsvp-thanks-title rv in" id="thanksTitle"></p>
+        <p class="rsvp-thanks-body rv in" id="thanksBody"></p>
+        <button class="btn-link" id="resetRsvp" type="button">Send another reply</button>
+      </div>
+    </section>
+
+    <!-- 6. الإطار الإبداعي (Evening schedule / آية المودة) -->
+    <section class="feature-frame" id="featureFrame" aria-label="Evening schedule">
+      <div class="dress-card">
+        <img
+          class="dress-frame"
+          src="./mop-assets/dress-frame.webp"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="dress-inner feature-inner">
+          <h2 class="feature-title rv" style="--d: 0s">&nbsp;</h2>
+          <p class="feature-en en-script rv-script" style="--d: .08s" dir="ltr">Evening Timeline</p>
+
+          <div class="feature-divider rv" style="--d: .14s" aria-hidden="true">
+            <span class="divider-line"></span>
+            <span class="divider-diamond">◇</span>
+            <span class="divider-line"></span>
+          </div>
+
+          <ul class="timeline-list">
+            <li class="timeline-item rv" style="--d: .20s">
+              <span class="timeline-time en-italic" dir="ltr">6:00 PM</span>
+              <span class="timeline-label">Guest arrival</span>
+            </li>
+            <li class="timeline-item rv" style="--d: .26s">
+              <span class="timeline-time en-italic" dir="ltr">7:00 PM</span>
+              <span class="timeline-label">Grand entrance</span>
+            </li>
+            <li class="timeline-item rv" style="--d: .32s">
+              <span class="timeline-time en-italic" dir="ltr">8:30 PM</span>
+              <span class="timeline-label">Dinner and dancing</span>
+            </li>
+          </ul>
+
+          <p class="feature-dua rv" style="--d: .38s">
+            May God bless you both and bring you together in goodness
+          </p>
+        </div>
+        <div class="dress-seal-slot">
+          <img
+            class="dress-seal rv-seal"
+            style="--d: .3s"
+            src="./mop-assets/seal.webp"
+            alt="Pearl wax seal"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. الرسالة الختامية -->
+    <footer class="footer" id="footer">
+      <p class="footer-lead rv" style="--d: 0s">With joyful hearts,</p>
+      <p class="footer-serif rv" style="--d: .1s">
+        we invite you to celebrate<br />
+        the start of our forever.
+      </p>
+      <p class="footer-italic rv" style="--d: .2s">
+        Your presence will make<br />
+        our day even brighter.
+      </p>
+      <p class="footer-love label-sub rv" style="--d: .25s">With love,</p>
+      <p class="footer-names rv-script" style="--d: .3s">
+        <span class="ar-couple">Charlotte</span>
+        <span class="footer-amp">&</span>
+        <span class="ar-couple">Henry</span>
+      </p>
+      <p class="footer-monogram monogram rv" style="--d: .34s" dir="ltr">C &amp; H</p>
+      <p class="footer-date rv" style="--d: .38s">
+        <span class="num-ltr" dir="ltr">09/18/2027</span><br />
+        at <span class="en-italic" dir="ltr">6:00 PM</span>
+      </p>
+      <div class="footer-seal-wrap">
+        <img
+          class="footer-seal rv-seal"
+          style="--d: .42s"
+          src="./mop-assets/seal.webp"
+          alt="Pearl wax seal"
+        />
+      </div>
+
+      <div class="ig-credit rv" style="--d: .48s">
+        <a
+          class="ig-link"
+          href="https://www.instagram.com/glowy.invites/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram glowy.invites"
+        >
+          <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          <span class="ig-handle en-italic" dir="ltr">@glowy.invites</span>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
